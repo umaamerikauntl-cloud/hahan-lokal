@@ -133,7 +133,6 @@ h1, h2, h3 { margin: 0; }
   background: var(--sage-500); border-radius: 58% 42% 46% 54% / 50% 60% 40% 50%;
 }
 .hero-inner { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--space-12); align-items: center; }
-.eyebrow { margin: 0 0 var(--space-3); font: 700 14px/20px var(--font-sans); color: var(--olive-700); text-transform: uppercase; letter-spacing: 1px; }
 .display-xl { font: 600 clamp(40px, 6vw, 64px)/1.02 var(--font-display); }
 .hero-lead { margin: var(--space-6) 0 var(--space-8); max-width: 34em; color: var(--ink-muted); font-size: 18px; line-height: 28px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }

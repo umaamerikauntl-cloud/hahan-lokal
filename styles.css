@@ -142,7 +142,6 @@ h1, h2, h3 { margin: 0; }
 .hero-media { position: relative; justify-self: center; width: min(440px, 100%); }
 .plate--hero { width: 100%; border: 12px solid var(--cream-50); }
 .plate--hero .plate-fallback { font-size: 32px; }
-.hero-tag { position: absolute; left: 0; bottom: 12%; }
 
 /* Sections */
 .section { padding: var(--space-16) 0; }
